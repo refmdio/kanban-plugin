@@ -1,0 +1,33 @@
+# Git ignore for Kanban plugin only
+
+# Node/React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+frontend/coverage/
+
+# Rust backend
+backend/target/
+backend/*.rlib
+backend/*.rmeta
+
+# Built plugin bundle
+kanban-plugin.zip
+kanban-plugin-*.zip
+dist/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+*.log.*
+
+# Env files
+.env
+.env.*
+!.env.example
+

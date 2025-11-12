@@ -1,0 +1,53 @@
+{
+  "id": "kanban",
+  "name": "Kanban Board",
+  "version": "0.1.0",
+  "author": "RefMD Team",
+  "repository": "https://github.com/refmdio/kanban-plugin",
+  "abi": "refmd-plugin/v1",
+  "mounts": [
+    "/kanban/*"
+  ],
+  "frontend": {
+    "entry": "index.mjs",
+    "mode": "esm"
+  },
+  "backend": {
+    "wasm": "backend/plugin.wasm"
+  },
+  "permissions": [
+    "doc.read",
+    "doc.write"
+  ],
+  "commands": [
+    "kanban.create",
+    "kanban.create_card",
+    "kanban.update_card",
+    "kanban.move_card",
+    "kanban.delete_card",
+    "kanban.update_columns",
+    "kanban.create_comment",
+    "kanban.update_comment",
+    "kanban.delete_comment",
+    "kanban.create_activity",
+    "kanban.update_activity",
+    "kanban.delete_activity"
+  ],
+  "ui": {
+    "toolbar": [
+      {
+        "title": "New Kanban Board",
+        "action": "kanban.create"
+      }
+    ],
+    "fileTree": {
+      "icon": "LayoutGrid",
+      "identify": {
+        "type": "kvFlag",
+        "key": "meta",
+        "path": "isKanban",
+        "equals": true
+      }
+    }
+  }
+}
